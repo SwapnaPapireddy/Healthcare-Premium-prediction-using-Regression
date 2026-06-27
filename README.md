@@ -1,5 +1,3 @@
-Based on the code you shared previously, your project is an **end-to-end Machine Learning Healthcare Insurance Premium Prediction System**, not a RAG application. Below is a professional, ATS-friendly, GitHub-ready README in the same style as your Healthline Assistant README.
-
 # 🩺 Healthcare Insurance Premium Prediction System
 
 An end-to-end Machine Learning application that predicts an individual's annual health insurance premium based on demographic, lifestyle, financial, and medical risk factors.
@@ -28,17 +26,13 @@ This project was developed to demonstrate an end-to-end Machine Learning workflo
 
 ---
 
-# 🎥 Demo Video
 
-**Watch the demo**
+### 🎥 Live Demo
 
-The demonstration showcases:
+🚀 **Try the application here:**
 
-* Data preprocessing pipeline
-* Feature engineering
-* Model prediction
-* Streamlit interface
-* Premium estimation workflow
+**[Healthcare Premium Prediction System - Live Demo](https://huggingface.co/spaces/swapnapapireddy3/Healthcare-Premium-Prediction-using-Regression)**
+
 
 ---
 
@@ -47,25 +41,31 @@ The demonstration showcases:
 ```
 Healthcare_Insurance_Premium_Prediction/
 │
-├── app.py                         # Streamlit application
-├── prediction_helper.py           # Prediction pipeline and preprocessing
-├── model_young.joblib             # Model for customers aged ≤ 25
-├── model_rest.joblib              # Model for customers aged > 25
-├── scaler.joblib                  # MinMaxScaler used during training
-├── requirements.txt               # Project dependencies
-├── README.md                      # Documentation
+├── README.md                          # Project documentation
+├── app.py                             # Streamlit application
+├── prediction_helper.py               # Prediction pipeline and preprocessing logic
 │
-├── notebooks/
-│   ├── EDA.ipynb
-│   ├── Model_Training.ipynb
-│   └── Feature_Engineering.ipynb
+├── eda_part_1.py                      # Data cleaning, EDA, feature engineering, and model development
+├── file_for_young.py                  # Training pipeline for young-age customer model
+├── file_for_young_with_gr.py          # Training pipeline with genetic risk feature (young customers)
+├── file_for_rest.py                   # Training pipeline for remaining age groups
+├── file_for_rest_with_gr.py           # Training pipeline with genetic risk feature (remaining customers)
+├── new_one.py                         # Additional experimentation and model analysis
 │
-├── dataset/
-│   └── premiums_young_with_gr.xlsx
+├── model_young.joblib                 # Trained regression model for young customers
+├── model_rest.joblib                  # Trained regression model for remaining customers
+├── scaler_young.joblib                # MinMaxScaler for young customer model
+├── scaler_rest.joblib                 # MinMaxScaler for remaining customer model
 │
-└── assets/
-    └── screenshots/
+├── premiums.xlsx                      # Original insurance premium dataset
+├── premiums_young.xlsx                # Dataset filtered for young customers
+├── premiums_rest.xlsx                 # Dataset filtered for remaining customers
+├── premiums_young_with_gr.xlsx        # Young customer dataset with genetic risk feature
+│
+└── requirements.txt                   # Python project dependencies
 ```
+
+
 
 ---
 
